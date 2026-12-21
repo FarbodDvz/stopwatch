@@ -22,6 +22,9 @@ function Stopwatch(){
     }
 
     function stop() {
+        if (!running) return;
+
+        setElapsedTime(performance.now() - startTimeRef.current);
         setRunning(false);
     }
 
