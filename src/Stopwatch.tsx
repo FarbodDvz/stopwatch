@@ -9,7 +9,7 @@ function Stopwatch(){
     useEffect(() => {
         if (running) {
             const intervalId = setInterval(() => {
-                setElapsedTime(Date.now() - startTimeRef.current);
+                setElapsedTime(performance.now() - startTimeRef.current);
             }, 10);
 
             return () => clearInterval(intervalId);
@@ -17,7 +17,7 @@ function Stopwatch(){
     }, [running]);
 
     function start() {
-        startTimeRef.current = Date.now() - elapsedTime;
+        startTimeRef.current = performance.now() - elapsedTime;
         setRunning(true);
     }
 
