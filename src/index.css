@@ -1,0 +1,85 @@
+:root{
+  --foreground-color: rgb(0, 224, 240);
+  --background-secondary-color: rgb(0, 28, 36);
+  --background-color: black;
+  --start-button-color: hsl(81, 99%, 40%);
+  --stop-button-color: hsl(2, 93%, 70%);
+  --reset-button-color: hsl(240, 100%, 70%);
+  --start-button-shadow-color: hsl(81, 99%, 20%);
+  --stop-button-shadow-color: hsl(2, 93%, 40%);
+  --reset-button-shadow-color: hsl(240, 100%, 50%);
+  --button-foreground-color: black;
+}
+
+body {
+  color: var(--foreground-color);
+  background: 
+  radial-gradient(ellipse 100% 100% at 50% 0%, var(--background-secondary-color), transparent),
+  var(--background-color);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 0;
+}
+
+.stopwatch-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  font-family: cursive;
+  margin-top: 10%;
+  border: 3px solid var(--foreground-color);
+  padding: 25px 45px;
+  border-radius: 25px;
+}
+
+.stopwatch-container .display {
+  font-size: 4rem;
+}
+
+.stopwatch-container .controls {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.stopwatch-container .controls button {
+  font-family: inherit;
+  font-size: 2.5rem;
+  border: none;
+  border-radius: 10px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.stopwatch-container .controls .start-button {
+  background-color: var(--start-button-color);
+  color: var(--button-foreground-color);
+  box-shadow: 0px 10px 0px var(--start-button-shadow-color);
+}
+.stopwatch-container .controls .stop-button {
+  background-color: var(--stop-button-color);
+  color: var(--button-foreground-color);
+  box-shadow: 0px 10px 0px var(--stop-button-shadow-color);
+}
+.stopwatch-container .controls .reset-button {
+  background-color: var(--reset-button-color);
+  color: var(--button-foreground-color);
+  box-shadow: 0px 10px 0px var(--reset-button-shadow-color);
+}
+
+.stopwatch-container .controls .start-button:active{
+  box-shadow: none;
+  transform: translateY(10px);
+}
+.stopwatch-container .controls .stop-button:active{
+  box-shadow: none;
+  transform: translateY(10px);
+}
+.stopwatch-container .controls .reset-button:active{
+  box-shadow: none;
+  transform: translateY(10px);
+}
